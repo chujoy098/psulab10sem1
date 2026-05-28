@@ -1,6 +1,7 @@
 #include <iostream>
 #include "main.h"
 int main() {
+    int n;
     do{
         std::cout << "Laboratory Work 9.\n"
         "Select task number:\n"
